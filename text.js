@@ -39,7 +39,7 @@ const TEXT = {
   // ---------- EXPERIENCE ----------
   // TO ADD NEW EXPERIENCE: copy one { ... } block, paste below, change words
   // TO ADD NEW BULLET: add "Your point", inside details: [...]
-  experience: [
+  Projects: [
     { emoji: "✨", title: "Observability", date: "Nov 2023 - Jan 2025", details: ["Built backend APIs and services."] },
     { emoji: "🐾", title: "CI/CD", date: "Feb 2023 - May 2023", details: ["Built Python tools and automations."] },
     { emoji: "🎨", title: "inventoryapi", date: "Apr 2020 - Dec 2022", details: ["Worked on web applications and features."] },
