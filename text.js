@@ -62,12 +62,15 @@ const TEXT = {
       visible: true,
       columns: 5,
       categories: [
-        { cat: "Programming", chips: ["Python (Boto3)", "Bash"] },
-        { cat: "Backend / Frameworks", chips: ["Flask", "PostgreSQL"] },
-        { cat: "Frontend", chips: ["HTML", "CSS", "JavaScript"] },
-        { cat: "DevOps", chips: ["AWS (EC2, S3, IAM, VPC)", "Docker Compose", "Kubernetes (Minikube)", "GitHub Actions", "CI/CD", "Nginx", "UFW"] },
-        { cat: "Monitoring & Tools", chips: ["Prometheus", "Grafana", "Node Exporter", "Uptime Kuma", "Git", "Linux (Ubuntu)", "Cron", "Systemd"] }
-      ]
+  { cat: "Programming", chips: ["Python", "Bash", "Boto3"] },
+  { cat: "Backend & Database", chips: ["Flask", "REST APIs", "PostgreSQL", "Pytest", "CRUD"] },
+  { cat: "Frontend", chips: ["HTML", "CSS", "JavaScript"] },
+  { cat: "Cloud & Linux", chips: ["AWS", "EC2", "S3", "IAM", "Amazon Linux", "Ubuntu", "Linux Administration"] },
+  { cat: "Containers & CI/CD", chips: ["Docker", "Docker Compose", "Kubernetes", "Minikube", "GitHub Actions", "Docker Hub", "CI/CD"] },
+  { cat: "Web & Networking", chips: ["Nginx", "SSH", "HTTP", "Ports", "Security Groups"] },
+  { cat: "Monitoring & Automation", chips: ["Prometheus", "Grafana", "Node Exporter", "cAdvisor", "Nginx Exporter", "Uptime Kuma", "Cron", "Systemd"] },
+  { cat: "Version Control", chips: ["Git", "GitHub"] }
+]
     },
     {
       id: "experience",
@@ -76,11 +79,47 @@ const TEXT = {
       visible: true,
       columns: 7,
       items: [
-        { emoji: "✨", title: "Observability", date: "Nov 2023 - Jan 2025", details: ["Built backend APIs and services."] },
-        { emoji: "🐾", title: "CI/CD", date: "Feb 2023 - May 2023", details: ["Built Python tools and automations."] },
-        { emoji: "🎨", title: "Inventory API", date: "Apr 2020 - Dec 2022", details: ["Worked on web applications and features."] },
-        { emoji: "🌱", title: "SysAdmin Box", date: "Aug 2018 - Jan 2019", details: ["Internship - learned software development."] }
-      ]
+  {
+    emoji: "📊",
+    title: "Kubernetes & Monitoring",
+    role: "— Orchestration & Observability",
+    date: "2026",
+    details: [
+      "Deployed the Inventory API, PostgreSQL, and Nginx on Minikube using Kubernetes.",
+      "Configured health probes, HPA autoscaling, Prometheus, Grafana, exporters, and Uptime Kuma alerts."
+    ]
+  },
+  {
+    emoji: "⚙️",
+    title: "CI/CD Pipeline",
+    role: "— Automation & Deployment",
+    date: "2026",
+    details: [
+      "Built a GitHub Actions pipeline to test and build the Inventory API.",
+      "Published Docker images to Docker Hub and automated deployment to AWS EC2 over SSH."
+    ]
+  },
+  {
+    emoji: "🐍",
+    title: "Inventory API",
+    role: "— Backend & Containerization",
+    date: "2026",
+    details: [
+      "Built a Flask REST API with CRUD operations backed by PostgreSQL.",
+      "Containerized the application using Docker and Docker Compose, with automated Pytest coverage."
+    ]
+  },
+  {
+    emoji: "☁️",
+    title: "SysAdmin Box",
+    role: "— AWS & Linux Administration",
+    date: "2026",
+    details: [
+      "Automated Linux server administration on AWS EC2 with Nginx.",
+      "Implemented scheduled log cleanup and compressed S3 backups using Bash, Python, Boto3, Cron, and IAM roles."
+    ]
+  }
+]
     },
     {
       id: "projects",
@@ -88,12 +127,7 @@ const TEXT = {
       type: "items",
       visible: true,
       columns: 12,
-      items: [
-        { emoji: "☁️", title: "SysAdmin Box", role: "— AWS & Linux Administration", date: "2026", details: ["Deployed an Amazon Linux server on AWS EC2 with Nginx.", "Automated log cleanup and S3 backups using Bash, Python, Boto3, and cron."] },
-        { emoji: "🐍", title: "Inventory API", role: "— Backend & Docker", date: "2026", details: ["Built a Flask REST API connected to PostgreSQL.", "Containerized the application using Docker and Docker Compose."] },
-        { emoji: "⚙️", title: "CI/CD Pipeline", role: "— Automation & Deployment", date: "2026", details: ["Implemented automated testing and deployment workflows using GitHub Actions.", "Built and published Docker images for the Inventory API."] },
-        { emoji: "📊", title: "Kubernetes & Monitoring", role: "— Orchestration & Observability", date: "2026", details: ["Deployed the Inventory API, PostgreSQL, and Nginx on Minikube.", "Configured Prometheus, Grafana, Node Exporter, cAdvisor, Nginx Exporter, and Uptime Kuma alerts."] }
-      ]
+      items: []
     },
     {
       id: "contact",
