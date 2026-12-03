@@ -136,7 +136,7 @@ const TEXT = {
       visible: true,
       columns: 4,
       socials: [
-        { emoji: "🔗", text: "linkedin", link: "https://www.linkedin.com/in/john-lawrence-missal-3b5a8b20a/" },
+        { emoji: "🔗", text: "linkedin", link: "https://www.linkedin.com/in/johnlawrencemissal/" },
         { emoji: "✉", text: "email me", link: "mailto:johnlawrencemissal@gmail.com" },
         { emoji: "💬", text: "text me", link: "https://wa.me/917542066419" },
         { emoji: "📸", text: "instagram", link: "https://www.instagram.com/john.lawrence.missal/" },
