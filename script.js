@@ -1,52 +1,127 @@
-// Fills site from TEXT in text.js - you never edit this file for text!
+// Rendering engine. Edit TEXT in text.js to control the portfolio.
+
 function toggle(el) {
   const details = el.parentElement.querySelector('.details');
   const arrow = el.querySelector('.arrow');
+  if (!details || !arrow) return;
   details.classList.toggle('open');
   arrow.textContent = details.classList.contains('open') ? '▾' : '▸';
 }
 
-// HERO
-document.getElementById('site-name').textContent = TEXT.name;
-document.getElementById('site-bio').textContent = TEXT.bio;
-const gBtn = document.getElementById('github-btn');
-gBtn.textContent = TEXT.githubBtn;
-gBtn.href = TEXT.githubLink;
-const rBtn = document.getElementById('resume-btn');
-rBtn.textContent = TEXT.resumeBtn;
-rBtn.href = TEXT.resumeLink;
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, char => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+}[char]));
 
-// LABELS + CONNECT
-document.getElementById('skills-label').textContent = TEXT.skillsLabel;
-document.getElementById('exp-label').textContent = TEXT.expLabel;
-document.getElementById('proj-label').textContent = TEXT.projLabel;
-document.getElementById('contact-label').textContent = TEXT.contactLabel;
-document.getElementById('connect-text').textContent = TEXT.connectText;
-document.getElementById('connect-gif').src = TEXT.connectGif;
+function applySettings(settings = {}) {
+  const root = document.documentElement;
+  const vars = {
+    '--font': settings.font,
+    '--page-bg': settings.background,
+    '--text': settings.textColor,
+    '--muted': settings.mutedColor,
+    '--card-bg': settings.cardBackground,
+    '--border': settings.borderColor,
+    '--chip-bg': settings.chipBackground,
+    '--chip-border': settings.chipBorder,
+    '--accent': settings.accentColor,
+    '--card-radius': settings.cardRadius,
+    '--card-padding': settings.cardPadding,
+    '--desktop-card-padding': settings.desktopCardPadding,
+    '--page-padding': settings.pagePadding,
+    '--desktop-page-padding': settings.desktopPagePadding,
+    '--section-gap': settings.sectionGap,
+    '--desktop-section-gap': settings.desktopSectionGap,
+    '--max-width': settings.maxWidth,
+    '--label-size': settings.labelSize,
+    '--heading-size': settings.headingSize,
+    '--desktop-heading-size': settings.desktopHeadingSize,
+    '--body-size': settings.bodySize,
+    '--desktop-body-size': settings.desktopBodySize,
+    '--chip-size': settings.chipSize,
+    '--desktop-chip-size': settings.desktopChipSize,
+    '--font-weight': settings.fontWeight,
+    '--border-width': settings.borderWidth,
+    '--tablet-columns': settings.tabletColumns,
+    '--desktop-columns': settings.desktopColumns
+  };
+  Object.entries(vars).forEach(([key, value]) => {
+    if (value !== undefined && value !== null && value !== '') root.style.setProperty(key, value);
+  });
+}
 
-// SKILLS - auto-adds when you add a category/chip in text.js!
-document.getElementById('skills-box').innerHTML = TEXT.skillCats.map(c => `
-  <div class="cat">${c.cat}</div>
-  ${c.chips.map(chip => `<span class="chip">${chip}</span>`).join('')}
-`).join('');
+function renderHero(hero = {}) {
+  const card = document.getElementById('hero-card');
+  if (!card) return;
+  card.hidden = hero.visible === false;
+  document.getElementById('site-name').textContent = hero.name || '';
+  document.getElementById('site-bio').textContent = hero.bio || '';
+  const github = document.getElementById('github-btn');
+  github.textContent = hero.githubBtn || '';
+  github.href = hero.githubLink || '#';
+  const resume = document.getElementById('resume-btn');
+  resume.textContent = hero.resumeBtn || '';
+  resume.href = hero.resumeLink || '#';
+}
 
-// EXPERIENCE + PROJECTS - auto-adds when you add a { ... } in text.js!
 function makeItem(item) {
   return `
-  <div class="item">
-    <div class="row" onclick="toggle(this)"><span class="emoji">${item.emoji}</span>
-      <div>
-        <div class="title">${item.title} ${item.role ? `<span>${item.role}</span>` : ''}</div>
-        <div class="date">${item.date}</div>
-      </div><span class="arrow">▸</span>
-    </div>
-    <ul class="details">${item.details.map(d => `<li>${d}</li>`).join('')}</ul>
-  </div>`;
+    <div class="item">
+      <div class="row" onclick="toggle(this)">
+        <span class="emoji">${escapeHTML(item.emoji || '')}</span>
+        <div>
+          <div class="title">${escapeHTML(item.title || '')}${item.role ? ` <span>${escapeHTML(item.role)}</span>` : ''}</div>
+          <div class="date">${escapeHTML(item.date || '')}</div>
+        </div>
+        <span class="arrow">▸</span>
+      </div>
+      <ul class="details">${(item.details || []).map(detail => `<li>${escapeHTML(detail)}</li>`).join('')}</ul>
+    </div>`;
 }
-document.getElementById('exp-box').innerHTML = TEXT.experience.map(makeItem).join('');
-document.getElementById('proj-box').innerHTML = TEXT.projects.map(makeItem).join('');
 
-// SOCIALS - auto-adds when you add a { ... } in text.js!
-document.getElementById('socials-box').innerHTML = TEXT.socials.map(s => `
-  <a class="social" href="${s.link}" target="_blank">${s.emoji} ${s.text}</a>
-`).join('');
+function renderSection(section) {
+  if (section.visible === false) return '';
+  const id = escapeHTML(section.id);
+  const title = escapeHTML(section.title || '');
+  const type = section.type || 'text';
+  let content = '';
+
+  if (type === 'skills') {
+    content = (section.categories || []).map(category => `
+      <div class="cat">${escapeHTML(category.cat || '')}</div>
+      ${(category.chips || []).map(chip => `<span class="chip">${escapeHTML(chip)}</span>`).join('')}
+    `).join('');
+  } else if (type === 'items') {
+    content = (section.items || []).map(makeItem).join('');
+  } else if (type === 'socials' || type === 'links') {
+    const links = type === 'socials' ? (section.socials || []) : (section.links || []);
+    content = links.map(link => `
+      <a class="social" href="${escapeHTML(link.link || '#')}" target="_blank" rel="noopener noreferrer">
+        ${escapeHTML(link.emoji || '🔗')} ${escapeHTML(link.text || '')}
+      </a>
+    `).join('');
+    if (type === 'socials' && section.connectText) {
+      content += `<p class="connect">${escapeHTML(section.connectText)}</p>`;
+      if (section.connectGif) {
+        content += `<img class="connect-gif" src="${escapeHTML(section.connectGif)}" alt="">`;
+      }
+    }
+  } else if (type === 'text') {
+    content = `<p class="section-text">${escapeHTML(section.content || '')}</p>`;
+  }
+
+  const width = Math.max(1, Math.min(12, Number(section.columns) || 12));
+  return `
+    <section class="card section-card section-${id}" data-section-id="${id}" style="--section-span:${width}">
+      <div class="label">${title}</div>
+      <div class="section-content">${content}</div>
+    </section>`;
+}
+
+function renderPortfolio() {
+  applySettings(TEXT.settings || {});
+  renderHero(TEXT.hero || {});
+  const sections = Array.isArray(TEXT.sections) ? TEXT.sections : [];
+  document.getElementById('sections-box').innerHTML = sections.map(renderSection).join('');
+}
+
+renderPortfolio();
