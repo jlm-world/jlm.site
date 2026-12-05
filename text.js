@@ -46,7 +46,7 @@ const TEXT = {
     githubBtn: "GitHub Profile",
     resumeBtn: "Resume",
     githubLink: "https://github.com/jlm-world",
-    resumeLink: "../meow/resume.pdf"
+    resumeLink: "./meow/resume.pdf"
   },
 
   // ---------- SECTIONS ----------
