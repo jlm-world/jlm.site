@@ -62,13 +62,13 @@ const TEXT = {
       visible: true,
       columns: 5,
       categories: [
-  { cat: "Programming", chips: ["Python", "Bash", "Boto3"] },
-  { cat: "Backend & Database", chips: ["Flask", "REST APIs", "PostgreSQL", "Pytest", "CRUD"] },
+  { cat: "Programming", chips: ["Python", "Bash"] },
+  { cat: "Backend & Database", chips: ["Flask", "REST APIs", "PostgreSQL", "Pytest"] },
   { cat: "Frontend", chips: ["HTML", "CSS", "JavaScript"] },
-  { cat: "Cloud & Linux", chips: ["AWS", "EC2", "S3", "IAM", "Amazon Linux", "Ubuntu", "Linux Administration"] },
-  { cat: "Containers & CI/CD", chips: ["Docker", "Docker Compose", "Kubernetes", "Minikube", "GitHub Actions", "Docker Hub", "CI/CD"] },
-  { cat: "Web & Networking", chips: ["Nginx", "SSH", "HTTP", "Ports", "Security Groups"] },
-  { cat: "Monitoring & Automation", chips: ["Prometheus", "Grafana", "Node Exporter", "cAdvisor", "Nginx Exporter", "Uptime Kuma", "Cron", "Systemd"] },
+  { cat: "Cloud & Linux", chips: ["AWS", "EC2", "S3", "IAM", "Linux", "Ubuntu"] },
+  { cat: "Containers & CI/CD", chips: ["Docker", "Docker Compose", "Kubernetes", "Minikube", "GitHub Actions"] },
+  { cat: "Web & Networking", chips: ["Nginx", "SSH", "HTTP", "Security Groups"] },
+  { cat: "Monitoring & Automation", chips: ["Prometheus", "Grafana", "Cron", "Systemd"] },
   { cat: "Version Control", chips: ["Git", "GitHub"] }
 ]
     },
@@ -83,9 +83,13 @@ const TEXT = {
     emoji: "📊",
     title: "Kubernetes & Monitoring",
     role: "— Orchestration & Observability",
-    date: "2026",
+    date: "Kubernetes • Minikube • Docker • Prometheus • Grafana • Node Exporter • cAdvisor • Nginx Exporter",
     details: [
-      "Deployed the Inventory API, PostgreSQL, and Nginx on Minikube using Kubernetes.",
+      "Ran containerized apps on Kubernetes: Minikube using deployments and services.
+● Learned how orchestration helps manage multiple containers together.
+● Set up Prometheus, Grafana, Node Exporter, cAdvisor, and Nginx Exporter to monitor the system.
+● Created simple dashboards to track CPU, memory, container health, and Nginx performance so issues could be
+noticed earlier.",
       "Configured health probes, HPA autoscaling, Prometheus, Grafana, exporters, and Uptime Kuma alerts."
     ]
   },
@@ -93,7 +97,7 @@ const TEXT = {
     emoji: "⚙️",
     title: "CI/CD Pipeline",
     role: "— Automation & Deployment",
-    date: "2026",
+    date: "GitHub Actions • Docker • Docker Hub • CI/CD • Git",
     details: [
       "Built a GitHub Actions pipeline to test and build the Inventory API.",
       "Published Docker images to Docker Hub and automated deployment to AWS EC2 over SSH."
@@ -103,7 +107,7 @@ const TEXT = {
     emoji: "🐍",
     title: "Inventory API",
     role: "— Backend & Containerization",
-    date: "2026",
+    date: "Flask • Python • PostgreSQL • REST APIs • Pytest • CRUD • Docker • Docker Compose",
     details: [
       "Built a Flask REST API with CRUD operations backed by PostgreSQL.",
       "Containerized the application using Docker and Docker Compose, with automated Pytest coverage."
@@ -113,7 +117,7 @@ const TEXT = {
     emoji: "☁️",
     title: "SysAdmin Box",
     role: "— AWS & Linux Administration",
-    date: "2026",
+    date: " AWS • EC2 • Amazon Linux • Nginx • Cron • Systemd • S3 • Security Groups • SSH • UFW • IAM",
     details: [
       "Automated Linux server administration on AWS EC2 with Nginx.",
       "Implemented scheduled log cleanup and compressed S3 backups using Bash, Python, Boto3, Cron, and IAM roles."
