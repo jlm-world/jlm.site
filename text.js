@@ -1,3 +1,5 @@
+
+
 const TEXT = {
   settings: {
     font: "'Mulish', sans-serif",
@@ -57,7 +59,7 @@ const TEXT = {
       ]
     },
     {
-      id: "projects",
+      id: "experience",
       title: "Projects",
       type: "items",
       visible: true,
@@ -111,7 +113,7 @@ const TEXT = {
       ]
     },
     {
-      id: "experience",
+      id: "projects",
       title: "Experience",
       type: "items",
       visible: true,
@@ -136,3 +138,4 @@ const TEXT = {
     }
   ]
 };
+
