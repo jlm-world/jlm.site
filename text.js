@@ -116,7 +116,7 @@ const TEXT = {
       id: "projects",
       title: "Experience",
       type: "items",
-      visible: true,
+      visible: false,
       columns: 12,
       items: []
     },
@@ -133,8 +133,8 @@ const TEXT = {
         { emoji: "📸", text: "instagram", link: "https://www.instagram.com/john.lawrence.missal/" },
         { emoji: "💭", text: "my blogs", link: "https://jlm.mataroa.blog/" }
       ],
-      connectText: "Let's Connect!",
-      connectGif: "https://media.tenor.com/PWbM1G5ybiQAAAAM/hello-kitty.gif"
+      connectText: "Let's Connect! 🥰",
+      
     }
   ]
 };
