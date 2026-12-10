@@ -34,7 +34,7 @@ const TEXT = {
   hero: {
     visible: true,
     name: "John Lawrence Missal",
-    bio: "Cloud & DevOps Enthusiast who loves clean systems, solving problems, and learning every day.",
+    bio: "Cloud & DevOps enthusiast with hands-on practice in AWS, Linux, Docker, Kubernetes, CI/CD, and monitoring. I can set up EC2 servers, containerize apps, automate deployments with GitHub Actions, and track performance with Prometheus and Grafana. I also build backend APIs with Flask and PostgreSQL. Open to DevOps / Cloud intern roles where I can work on real systems and contribute.",
     githubBtn: "GitHub Profile",
     resumeBtn: "Resume",
     githubLink: "https://github.com/jlm-world",
@@ -125,7 +125,7 @@ const TEXT = {
       title: "Contact & Socials",
       type: "socials",
       visible: true,
-      columns: 4,
+      columns: 5,
       socials: [
         { emoji: "🔗", text: "linkedin", link: "https://www.linkedin.com/in/johnlawrencemissal/" },
         { emoji: "✉", text: "email me", link: "mailto:johnlawrencemissal@gmail.com" },
