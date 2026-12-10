@@ -48,7 +48,7 @@ const TEXT = {
       visible: true,
       columns: 5,
       categories: [
-        { cat: "Programming", chips: ["Python", "Bash"] },
+        { cat: "Programming", chips: ["Pkython", "Bash"] },
         { cat: "Backend & Database", chips: ["Flask", "REST APIs", "PostgreSQL", "Pytest"] },
         { cat: "Frontend", chips: ["HTML", "CSS", "JavaScript"] },
         { cat: "Cloud & Linux", chips: ["AWS", "EC2", "S3", "IAM", "Linux", "Ubuntu"] },
