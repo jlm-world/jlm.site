@@ -34,7 +34,7 @@ const TEXT = {
   hero: {
     visible: true,
     name: "John Lawrence Missal",
-    bio: "Cloud & DevOps enthusiast with hands-on practice in AWS, Linux, Docker, Kubernetes, CI/CD, and monitoring. I can set up EC2 servers, containerize apps, automate deployments with GitHub Actions, and track performance with Prometheus and Grafana. I also build backend APIs with Flask and PostgreSQL. Open to DevOps / Cloud intern roles where I can work on real systems and contribute.",
+    bio: "DevOps & Cloud — AWS, Docker, Kubernetes, CI/CD, Prometheus & Grafana. I build APIs and deploy them end-to-end.",
     githubBtn: "GitHub Profile",
     resumeBtn: "Resume",
     githubLink: "https://github.com/jlm-world",
