@@ -302,6 +302,9 @@ h1 {
     .chip {
         font-size: var(--chip-size-d);
         padding: var(--chip-pad-d);
+    
+  background: rgba(39, 39, 42, 0.4);
+
     }
 }
 
@@ -318,3 +321,4 @@ h1 {
         grid-column: span var(--section-span, 12);
     }
 }
+

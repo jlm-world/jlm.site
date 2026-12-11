@@ -48,7 +48,7 @@ const TEXT = {
       visible: true,
       columns: 5,
       categories: [
-        { cat: "Programming", chips: ["Pkython", "Bash"] },
+        { cat: "Programming", chips: ["Python", "Bash"] },
         { cat: "Backend & Database", chips: ["Flask", "REST APIs", "PostgreSQL", "Pytest"] },
         { cat: "Frontend", chips: ["HTML", "CSS", "JavaScript"] },
         { cat: "Cloud & Linux", chips: ["AWS", "EC2", "S3", "IAM", "Linux", "Ubuntu"] },
@@ -128,7 +128,7 @@ const TEXT = {
       columns: 5,
       socials: [
         { emoji: "🔗", text: "linkedin", link: "https://www.linkedin.com/in/johnlawrencemissal/" },
-        { emoji: "✉", text: "email me", link: "mailto:johnlawrencemissal@gmail.com" },
+        { emoji: "📩", text: "email me", link: "mailto:johnlawrencemissal@gmail.com" },
         { emoji: "💬", text: "text me", link: "https://wa.me/917542066419" },
         { emoji: "📸", text: "instagram", link: "https://www.instagram.com/john.lawrence.missal/" },
         { emoji: "💭", text: "my blogs", link: "https://jlm.mataroa.blog/" }
