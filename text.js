@@ -46,7 +46,7 @@ const TEXT = {
       title: "Skills",
       type: "skills",
       visible: true,
-      columns: 5,
+      columns: 4,
       categories: [
         { cat: "Programming", chips: ["Python", "Bash"] },
         { cat: "Backend & Database", chips: ["Flask", "REST APIs", "PostgreSQL", "Pytest"] },
@@ -63,7 +63,7 @@ const TEXT = {
       title: "Projects",
       type: "items",
       visible: true,
-      columns: 7,
+      columns: 8,
       items: [
         {
           emoji: "📊",
@@ -125,7 +125,7 @@ const TEXT = {
       title: "Contact & Socials",
       type: "socials",
       visible: true,
-      columns: 5,
+      columns: 4,
       socials: [
         { emoji: "🔗", text: "linkedin", link: "https://www.linkedin.com/in/johnlawrencemissal/" },
         { emoji: "📩", text: "email me", link: "mailto:johnlawrencemissal@gmail.com" },

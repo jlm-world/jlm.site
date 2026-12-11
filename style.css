@@ -280,7 +280,10 @@ h1 {
 @media (min-width: 768px) {
     body {
         padding: var(--page-pad-d);
-    }
+        
+zoom: calc(100vw / 390 * 100%); }
+}
+    
 
     .wrap {
         gap: var(--gap-d);
@@ -306,7 +309,7 @@ h1 {
   background: rgba(39, 39, 42, 0.4);
 
     }
-}
+
 
 @media (min-width: 1024px) {
     .wrap {
@@ -315,10 +318,13 @@ h1 {
 
     .hero {
         grid-column: span 12;
+
+        
     }
 
     .section-card {
         grid-column: span var(--section-span, 12);
     }
 }
+
 
