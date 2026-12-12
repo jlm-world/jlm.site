@@ -125,7 +125,7 @@ const TEXT = {
       title: "Contact & Socials",
       type: "socials",
       visible: true,
-      columns: 4,
+      columns: 3,
       socials: [
         { emoji: "🔗", text: "linkedin", link: "https://www.linkedin.com/in/johnlawrencemissal/" },
         { emoji: "📩", text: "email me", link: "mailto:johnlawrencemissal@gmail.com" },
