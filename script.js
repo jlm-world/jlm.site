@@ -126,3 +126,19 @@ function renderPortfolio() {
 
 renderPortfolio();
 
+// PC TABS
+const tabs = document.querySelectorAll('.tab');
+const cards = document.querySelectorAll('.section-card');
+tabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    tabs.forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    cards.forEach(c => c.classList.remove('show'));
+    document.querySelector('.section-' + tab.dataset.tab).classList.add('show');
+  });
+});
+
+// SHOW SKILLS ON REFRESH
+document.querySelector('.section-skills').classList.add('show');
+
+if (window.innerWidth < 768) document.querySelector('.github-icon-pc')?.remove();
