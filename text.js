@@ -122,19 +122,19 @@ const TEXT = {
     },
     {
       id: "contact",
-      title: "Contact & Socials",
+      title: "Let's Connect! 🥰",
       type: "socials",
       visible: true,
       columns: 2,
       socials: [
-        { emoji: "🔗", text: "linkedin", link: "https://www.linkedin.com/in/johnlawrencemissal/" },
-        { emoji: "📩", text: "email me", link: "mailto:johnlawrencemissal@gmail.com" },
-        { emoji: "💬", text: "text me", link: "https://wa.me/917542066419" },
-        { emoji: "📸", text: "instagram", link: "https://www.instagram.com/john.lawrence.missal/" },
-        { emoji: "💭", text: "my blogs", link: "https://jlm.mataroa.blog/" }
+        { icon: "https://img.icons8.com/ios-filled/50/ffffff/linkedin.png", text: "linkedin", link: "https://www.linkedin.com/in/johnlawrencemissal/" },
+        { icon: "https://cdn.simpleicons.org/gmail/ffffff", text: "email me", link: "mailto:johnlawrencemissal@gmail.com" },
+        { icon: "https://cdn.simpleicons.org/whatsapp/ffffff", text: "text me", link: "https://wa.me/917542066419" },
+        { icon: "https://cdn.simpleicons.org/instagram/ffffff", text: "instagram", link: "https://www.instagram.com/john.lawrence.missal/" },
+        { icon: "https://cdn.simpleicons.org/blogger/ffffff", text: "my blogs", link: "https://jlm.mataroa.blog/" },
       ],
-      connectText: "Let's Connect! 🥰",
-      
+      connectText: "Let's Connect ! 🥰",
+
     }
   ]
 };

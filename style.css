@@ -1,4 +1,4 @@
-/* ===== BASE - ONLY font + colours, NO SIZES HERE ===== */
+/* BASE - 1 code for phone + PC */
 * {
   font-family: 'Mulish', sans-serif;
   font-weight: 700;
@@ -10,49 +10,132 @@
 body {
   background: #000;
   color: #e4e4e7;
+  padding: 12px;
+  zoom: 92%;
 }
 
-.card {
-  background: #151515;
-  border: 1px solid #27272a;
-  border-radius: 14px;
+.wrap {
+  max-width: 2120px;
+  margin: 0 auto;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 15px;
 }
+
+.sections-box {
+  display: contents;
+}
+
+.card { background: #121111; border: 1px solid rgba(255,255,255,0.08); border-radius: 16px; padding: 28px; box-shadow: 0 8px 30px rgba(0,0,0,0.35); }
 
 .label {
+  font-size: 21px;
   letter-spacing: 2px;
   text-transform: uppercase;
   color: #a1a1aa;
   border-bottom: 1px solid #27272a;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
 }
 
-.sub,
-.date,
-.details,
-.welcome {
+h1 {
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.sub {
+  font-size: 13px;
   color: #a1a1aa;
+  margin-top: 6px;
+  line-height: 1.6;
+}
+
+.btns {
+  display: flex !important;
+  gap: 10px !important;
+  margin-top: 16px !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+}
+
+.btns>* {
+  align-self: center !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  vertical-align: middle !important;
 }
 
 .btn {
-  background: #fff;
-  color: #000;
-  border: 0;
+  background: #fff !important;
+  color: #000 !important;
+  border: 0 !important;
+  padding: 0 12px !important;
+  border-radius: 8px !important;
+  font-size: 17px !important;
+  text-decoration: none !important;
+  height: 32px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  line-height: 1 !important;
 }
 
 .btn2 {
-  background: #27272a;
-  color: #fff;
-  border: 1px solid #3f3f46;
+  background: #27272a !important;
+  color: #fff !important;
+  border: 1px solid #3f3f46 !important;
+  padding: 0 12px !important;
+  border-radius: 8px !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+  height: 32px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  line-height: 1 !important;
 }
 
 .chip {
   background: #242323;
   border: 1px solid #3f3f46;
+  padding: 4px 8px;
+  border-radius: 9px;
+  font-size: 11px;
+  margin: 0 4px 4px 0;
+  display: inline-block;
 }
 
 .cat {
+  font-size: 10px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
   color: #71717a;
+  margin: 12px 0 6px;
+}
+
+.item {
+  padding: 12px 0;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  cursor: pointer;
+}
+
+.emoji {
+  font-size: 20px;
+}
+
+.title {
+  font-size: 14px;
+  border-bottom: 1px solid #27272a;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
 }
 
 .title span {
@@ -60,419 +143,139 @@ body {
   font-weight: 600;
 }
 
+.date {
+  font-size: 12px;
+  color: #a1a1aa;
+  margin-top: 2px;
+}
+
 .arrow {
+  margin-left: auto;
   color: #a1a1aa;
 }
 
+.details {
+  display: none;
+  padding: 12px 0 0 32px;
+  font-size: 13px;
+  color: #a1a1aa;
+  line-height: 1.7;
+  list-style: disc;
+}
+
+.details.open {
+  display: block;
+}
+
 .social {
+  display: inline-flex;
+  width: 49%;
+  gap: 8px;
+  align-items: center;
+  padding: 5px;
+  font-size: 13px;
   text-decoration: none;
   color: #e4e4e7;
+  margin-bottom: 8px;
+}
+
+.welcome {
+  border-top: 1px solid #27272a;
+  margin: 14px 0 90px;
+  padding-top: 14px;
+  font-size: 13px;
+  color: #a1a1aa;
+  line-height: 1.6;
+}
+
+.connect {
+  font-size: 18px;
+  margin-top: 40px;
+}
+
+.connect-gif {
+  width: 60px;
 }
 
 .section-text {
   color: #a1a1aa;
+  font-size: 13px;
+  line-height: 1.7;
 }
 
-.sections-box {
-  display: contents;
+.card .item:empty {
+  display: none !important;
 }
 
-/* ===== PHONE ONLY - ALL PHONE SIZES HERE, CHANGE PHONE HERE ONLY ===== */
-@media (max-width: 767px) {
-  body {
-    padding: 16px;
-    zoom: 92%;
-  }
-
-  .wrap {
-    max-width: 2120px;
-    margin: 0 auto;
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 16px;
-  }
-
-  .card {
-    padding: 22px;
-    /* PHONE box padding */
-  }
-
-  .label {
-    font-size: 21px;
-    /* PHONE box title */
-    padding-bottom: 10px;
-    margin-bottom: 10px;
-  }
-
-  h1 {
-    font-size: 24px;
-    /* PHONE name */
-    line-height: 1.2;
-  }
-
-  .sub {
-    font-size: 13px;
-    /* PHONE desc */
-    margin-top: 6px;
-    line-height: 1.6;
-  }
-
-  .btns {
-    display: flex;
-    gap: 10px;
-    margin-top: 16px;
-    flex-wrap: wrap;
-  }
-
-  .btn,
-  .btn2 {
-    padding: 7px 12px;
-    /* PHONE button size */
-    border-radius: 8px;
-    font-size: 11px;
-    /* PHONE button text */
-    text-decoration: none;
-  }
-
-  .chip {
-    padding: 4px 8px;
-    /* PHONE chip size */
-    border-radius: 9px;
-    font-size: 11px;
-    /* PHONE chip text */
-    margin: 0 4px 4px 0;
-    display: inline-block;
-  }
-
-  .cat {
-    font-size: 10px;
-    /* PHONE category */
-    margin: 12px 0 6px;
-  }
-
-  .item {
-    padding: 12px 0;
-  }
-
-  .row {
-    display: flex;
-    gap: 12px;
-    align-items: flex-start;
-    cursor: pointer;
-  }
-
-  .emoji {
-    font-size: 20px;
-    /* PHONE emoji */
-  }
-
-  .title {
-    font-size: 14px;
-    /* PHONE project title */
-    border-bottom: 1px solid #27272a;
-    padding-bottom: 8px;
-    margin-bottom: 8px;
-  }
-
-  .date {
-    font-size: 12px;
-    /* PHONE date */
-    margin-top: 2px;
-  }
-
-  .details {
-    display: none;
-    padding: 12px 0 0 32px;
-    font-size: 13px;
-    /* PHONE details */
-    line-height: 1.7;
-    list-style: disc;
-  }
-
-  .details.open {
-    display: block;
-  }
-
-  .social {
-    display: inline-flex;
-    width: 49%;
-    gap: 8px;
-    align-items: center;
-    padding: 5px;
-    font-size: 13px;
-    /* PHONE social */
-    margin-bottom: 8px;
-  }
-
-  .welcome {
-    border-top: 1px solid #27272a;
-    margin: 14px 0 90px;
-    padding-top: 14px;
-    font-size: 13px;
-    line-height: 1.6;
-  }
-
-  .connect {
-    font-size: 18px;
-    margin-top: 40px;
-  }
-
-  .connect-gif {
-    width: 60px;
-  }
-
-  .section-text {
-    font-size: 13px;
-    line-height: 1.7;
-  }
-
-  .card .item:empty {
-    display: none !important;
-  }
-
-  .hero {
-    display: block !important;
-  }
-
-  .tabs {
-    display: none !important;
-  }
-
-  .github-icon-pc {
-    display: none !important;
-    visibility: hidden !important;
-    width: 0 !important;
-    height: 0 !important;
-  }
-
-  .section-card {
-    display: block !important;
-    width: 100% !important;
-  }
-
-  ::-webkit-scrollbar {
-    width: 3px !important;
-  }
-
-  ::-webkit-scrollbar-track {
-    background: #000 !important;
-  }
-
-  ::-webkit-scrollbar-thumb {
-    background: #27272a !important;
-    border-radius: 999px !important;
-  }
+.tabs {
+  display: none !important;
 }
 
-/* ===== PC ONLY - ALL PC SIZES HERE, CHANGE PC HERE ONLY ===== */
+.hero {
+  display: block !important;
+}
+
+.hero .btn {
+  display: none !important;
+}
+
+.github-icon-pc {
+  display: none !important;
+}
+
+.github-icon-phone {
+  display: flex !important;
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 50% !important;
+  background: #fff !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+::-webkit-scrollbar {
+  width: 5px !important;
+  height: 2px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: #000 !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a !important;
+  border-radius: 999px !important;
+}
+
+.github-icon-phone img {
+  display: block !important;
+  width: 20px !important;
+  height: 20px !important;
+}
+
+
+/* PC ONLY - 2 diffs only */
 @media (min-width: 768px) {
-  body {
-    padding: 16px;
-    zoom: 92%;
-  }
-
-  .wrap {
-    max-width: 2120px;
-    margin: 0 auto;
-    gap: 16px;
-    display: flex !important;
-    flex-direction: column !important;
-    height: auto !important;
-    overflow: visible !important;
-  }
-
   .card {
     padding: 26px;
-    /* PC box padding */
-  }
-
-  .label {
-    font-size: 21px;
-    /* PC box title */
-    padding-bottom: 10px;
-    margin-bottom: 10px;
   }
 
   h1 {
     font-size: 30px;
-    /* PC name */
-    line-height: 1.2;
   }
 
   .sub {
-    font-size: 15px;
-    /* PC desc */
-    margin-top: 6px;
-    line-height: 1.6;
-  }
-
-  .btns {
-    display: flex;
-    gap: 10px;
-    margin-top: 16px;
-    flex-wrap: wrap;
-  }
-
-  .btn,
-  .btn2 {
-    padding: 7px 12px;
-    /* PC button size */
-    border-radius: 8px;
-    font-size: 17px;
-    /* PC button text */
-    text-decoration: none;
+    font-size: 18px;
   }
 
   .chip {
+    font-size: 13px;
     padding: 7px 12px;
-    /* PC chip size */
-    border-radius: 9px;
-    font-size: 13px;
-    /* PC chip text */
-    margin: 0 4px 4px 0;
-    display: inline-block;
-    background: rgba(39, 39, 42, 0.4);
-  }
-
-  .cat {
-    font-size: 10px;
-    /* PC category */
-    margin: 12px 0 6px;
-  }
-
-  .item {
-    padding: 12px 0;
-  }
-
-  .row {
-    display: flex;
-    gap: 12px;
-    align-items: flex-start;
-    cursor: pointer;
-  }
-
-  .emoji {
-    font-size: 20px;
-    /* PC emoji */
-  }
-
-  .title {
-    font-size: 14px;
-    /* PC project title */
-    border-bottom: 1px solid #27272a;
-    padding-bottom: 8px;
-    margin-bottom: 8px;
-  }
-
-  .date {
-    font-size: 12px;
-    /* PC date */
-    margin-top: 2px;
-  }
-
-  .details {
-    display: none;
-    padding: 12px 0 0 32px;
-    font-size: 13px;
-    /* PC details */
-    line-height: 1.7;
-    list-style: disc;
-  }
-
-  .details.open {
-    display: block;
-  }
-
-  .social {
-    display: inline-flex;
-    width: 49%;
-    gap: 8px;
-    align-items: center;
-    padding: 5px;
-    font-size: 13px;
-    /* PC social */
-    margin-bottom: 8px;
-  }
-
-  .welcome {
-    border-top: 1px solid #27272a;
-    margin: 14px 0 90px;
-    padding-top: 14px;
-    font-size: 13px;
-    line-height: 1.6;
-  }
-
-  .connect {
-    font-size: 18px;
-    margin-top: 40px;
-  }
-
-  .connect-gif {
-    width: 60px;
-  }
-
-  .section-text {
-    font-size: 13px;
-    line-height: 1.7;
-  }
-
-  .card .item:empty {
-    display: none !important;
-  }
-
-  .tabs {
-    display: none !important;
-  }
-
-  .hero {
-    display: grid !important;
-    grid-template-columns: 1fr auto !important;
-    align-items: center !important;
-    gap: 20px !important;
-  }
-
-  .hero h1 {
-    grid-column: 1 !important;
-    grid-row: 1 !important;
-  }
-
-  .hero .sub {
-    grid-column: 1 !important;
-    grid-row: 2 !important;
-  }
-
-  .hero .btns {
-    grid-column: 1 !important;
-    grid-row: 3 !important;
-  }
-
-  .hero .btn {
-    display: none !important;
-  }
-
-  .github-icon-pc {
-    grid-column: 2 !important;
-    grid-row: 1 / span 3 !important;
-    align-self: center !important;
-    display: flex !important;
-    visibility: visible !important;
-    width: 120px !important;
-    height: 120px !important;
-    border-radius: 50% !important;
-    background: #fff !important;
-    color: #000 !important;
-    align-items: center !important;
-    justify-content: center !important;
-    font-size: 28px !important;
-    text-decoration: none !important;
   }
 
   .section-card {
     display: block !important;
-    grid-column: 1 / -1 !important;
     width: 100% !important;
-    max-width: none !important;
-    margin: 0 !important;
   }
 
   .section-skills {
@@ -485,9 +288,8 @@ body {
   }
 
   .section-skills .chip {
-    padding: 8px 14px !important;
+    padding: 5px 14px !important;
     font-size: 14px !important;
-    margin: 0 6px 8px 0 !important;
   }
 
   .section-skills .cat {
@@ -495,17 +297,27 @@ body {
     margin-top: 18px !important;
   }
 
-  ::-webkit-scrollbar {
-    width: 2px !important;
-    height: 2px !important;
-  }
+.section-experience .date { font-size: 14px !important; line-height: 1.4 !important; color: #a1a1aa !important; }
+.section-experience .title { font-size: 19px !important; line-height: 1.4 !important; }
 
-  ::-webkit-scrollbar-track {
-    background: #000 !important;
-  }
+.section-experience .details { font-size: 18px !important; line-height: 1.7 !important; }
 
-  ::-webkit-scrollbar-thumb {
-    background: #27272a !important;
-    border-radius: 999px !important;
-  }
 }
+
+.contact-icons { display: flex !important; gap: 12px !important; flex-wrap: wrap !important; justify-content: center !important; margin-top: 16px !important; }
+.contact-icon { width: 48px !important; height: 48px !important; border-radius: 50% !important; background: #27272a !important; display: flex !important; align-items: center !important; justify-content: center !important; }
+.contact-icon img { width: 22px !important; height: 22px !important; display: block !important; }
+.social { display: none !important; }
+
+.section-contact .label { display: none !important; }
+
+.connect { text-align: center !important; }
+.section-contact .connect { text-align: center !important; }
+.connectText { text-align: center !important; }
+.section-contact { padding: 9px 22px !important; }
+.section-contact .contact-icons { margin-top: 8px !important; margin-bottom: 0 !important; }
+.section-contact .connect { margin-top: 0 !important; margin-bottom: 8px !important; }
+
+.section-experience .title + .role,
+.section-experience .company + .role { display: block !important; width: 100% !important; }
+

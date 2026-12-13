@@ -56,11 +56,9 @@ function renderHero(hero = {}) {
   document.getElementById('site-name').textContent = hero.name || '';
   document.getElementById('site-bio').textContent = hero.bio || '';
   const github = document.getElementById('github-btn');
-  github.textContent = hero.githubBtn || '';
-  github.href = hero.githubLink || '#';
+  if (github) { github.textContent = hero.githubBtn || ''; github.href = hero.githubLink || '#'; }
   const resume = document.getElementById('resume-btn');
-  resume.textContent = hero.resumeBtn || '';
-  resume.href = hero.resumeLink || '#';
+  if (resume) { resume.textContent = hero.resumeBtn || ''; resume.href = hero.resumeLink || '#'; }
 }
 
 function makeItem(item) {
@@ -69,7 +67,7 @@ function makeItem(item) {
       <div class="row" onclick="toggle(this)">
         <span class="emoji">${escapeHTML(item.emoji || '')}</span>
         <div>
-          <div class="title">${escapeHTML(item.title || '')}${item.role ? ` <span>${escapeHTML(item.role)}</span>` : ''}</div>
+          <div class="title">${escapeHTML(item.title || '')}${item.role ? ` <span class="role">${escapeHTML(item.role)}</span>` : ''}</div>
           <div class="date">${escapeHTML(item.date || '')}</div>
         </div>
         <span class="arrow">▸</span>
@@ -94,11 +92,11 @@ function renderSection(section) {
     content = (section.items || []).map(makeItem).join('');
   } else if (type === 'socials' || type === 'links') {
     const links = type === 'socials' ? (section.socials || []) : (section.links || []);
-    content = links.map(link => `
-      <a class="social" href="${escapeHTML(link.link || '#')}" target="_blank" rel="noopener noreferrer">
-        ${escapeHTML(link.emoji || '🔗')} ${escapeHTML(link.text || '')}
-      </a>
-    `).join('');
+    content = `<div class="contact-icons">` + links.map(link => `
+    <a class="contact-icon" href="${escapeHTML(link.link || '#')}" target="_blank" rel="noopener noreferrer">
+      <img src="${escapeHTML(link.icon || 'https://cdn.simpleicons.org/link/ffffff')}" alt="${escapeHTML(link.text || '')}">
+    </a>
+  `).join('') + `</div>`;
     if (type === 'socials' && section.connectText) {
       content += `<p class="connect">${escapeHTML(section.connectText)}</p>`;
       if (section.connectGif) {
@@ -126,7 +124,7 @@ function renderPortfolio() {
 
 renderPortfolio();
 
-// PC TABS
+// PC TABS - kept, but safe if tabs deleted
 const tabs = document.querySelectorAll('.tab');
 const cards = document.querySelectorAll('.section-card');
 tabs.forEach(tab => {
@@ -134,11 +132,19 @@ tabs.forEach(tab => {
     tabs.forEach(t => t.classList.remove('active'));
     tab.classList.add('active');
     cards.forEach(c => c.classList.remove('show'));
-    document.querySelector('.section-' + tab.dataset.tab).classList.add('show');
+    document.querySelector('.section-' + tab.dataset.tab)?.classList.add('show');
   });
 });
 
-// SHOW SKILLS ON REFRESH
-document.querySelector('.section-skills').classList.add('show');
+if (window.innerWidth < 768) {
+  document.querySelectorAll('.role').forEach(el => {
+    if (!el.previousElementSibling || el.previousElementSibling.tagName !== 'BR') {
+      el.insertAdjacentHTML('beforebegin', '<br>');
+    }
+  });
+}
+
+// SHOW SKILLS ON REFRESH - safe
+document.querySelector('.section-skills')?.classList.add('show');
 
 if (window.innerWidth < 768) document.querySelector('.github-icon-pc')?.remove();
