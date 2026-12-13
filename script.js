@@ -67,13 +67,15 @@ function makeItem(item) {
       <div class="row" onclick="toggle(this)">
         <span class="emoji">${escapeHTML(item.emoji || '')}</span>
         <div>
-          <div class="title">${escapeHTML(item.title || '')}${item.role ? ` <span class="role">${escapeHTML(item.role)}</span>` : ''}</div>
+         <div class="title">${escapeHTML(item.title || '')}${item.role ? ` <span class="role">${escapeHTML(item.role)}</span> <a style="font-size:11px;text-decoration:none;color:#06418a;margin-left:6px" href="${{ 'JLM Portfolio': 'https://github.com/jlm-world/jlm.site/blob/main/README.md', 'SysAdmin Box': 'https://github.com/jlm-world/devops1.1-sysadmin-box/blob/main/README.md', 'Inventory API': 'https://github.com/jlm-world/inventory-api/blob/main/README.md', 'CI/CD Pipeline': 'https://github.com/jlm-world/cicd-pipeline/blob/main/README.md', 'Kubernetes & Monitoring': 'https://github.com/jlm-world/kubernetes-monitoring/blob/main/README.md' }[item.title] || 'https://github.com/jlm-world'}" target="_blank">README</a>` : ''}</div>
           <div class="date">${escapeHTML(item.date || '')}</div>
         </div>
         <span class="arrow">▸</span>
       </div>
       <ul class="details">${(item.details || []).map(detail => `<li>${escapeHTML(detail)}</li>`).join('')}</ul>
     </div>`;
+
+
 }
 
 function renderSection(section) {
@@ -82,12 +84,13 @@ function renderSection(section) {
   const title = escapeHTML(section.title || '');
   const type = section.type || 'text';
   let content = '';
-
   if (type === 'skills') {
-    content = (section.categories || []).map(category => `
-      <div class="cat">${escapeHTML(category.cat || '')}</div>
-      ${(category.chips || []).map(chip => `<span class="chip">${escapeHTML(chip)}</span>`).join('')}
-    `).join('');
+    const cats = section.categories || [];
+    const cols = [];
+    for (let i = 0; i < cats.length; i += 3) cols.push(cats.slice(i, i + 3));
+    content = cols.map(col => `<div class="skill-col">` + col.map(category => `
+      <div class="skill-block"><div class="cat">${escapeHTML(category.cat || '')}</div>${(category.chips || []).map(chip => `<span class="chip">${escapeHTML(chip)}</span>`).join('')}</div>
+    `).join('') + `</div>`).join('');
   } else if (type === 'items') {
     content = (section.items || []).map(makeItem).join('');
   } else if (type === 'socials' || type === 'links') {
@@ -121,8 +124,42 @@ function renderPortfolio() {
   const sections = Array.isArray(TEXT.sections) ? TEXT.sections : [];
   document.getElementById('sections-box').innerHTML = sections.map(renderSection).join('');
 }
+// PROJECTS PAGE SYSTEM - 4 per page - auto-find
+window.projPage = 1;
+window.showProjPage = function (page) {
+  const section = document.querySelector('.section-experience') || document.querySelector('.section-projects');
+  if (!section) return;
+  const items = section.querySelectorAll('.item');
+  if (!items.length) return;
+  let pager = section.querySelector('.proj-pager');
+  // PHONE: show all, no pages
+  if (window.innerWidth < 768) {
+    items.forEach(item => item.style.display = '');
+    if (pager) pager.style.display = 'none';
+    return;
+  }
+  // PC: 4 per page
+  const perPage = 4;
+  const totalPages = Math.ceil(items.length / perPage);
+  window.projPage = Math.max(1, Math.min(page, totalPages));
+  items.forEach((item, i) => {
+    const show = i >= (window.projPage - 1) * perPage && i < window.projPage * perPage;
+    item.style.display = show ? '' : 'none';
+  });
+  if (!pager) {
+    pager = document.createElement('div');
+    pager.className = 'proj-pager';
+    section.appendChild(pager);
+  }
+  pager.style.display = 'flex';
+  pager.innerHTML = `<button onclick="showProjPage(${window.projPage - 1})" ${window.projPage === 1 ? 'disabled' : ''}>←</button> <span>  ${window.projPage} / ${totalPages} </span> <button onclick="showProjPage(${window.projPage + 1})" ${window.projPage === totalPages ? 'disabled' : ''}>→</button>`;
+};
+setTimeout(() => window.showProjPage(1), 100);
+
 
 renderPortfolio();
+
+
 
 // PC TABS - kept, but safe if tabs deleted
 const tabs = document.querySelectorAll('.tab');
@@ -136,15 +173,8 @@ tabs.forEach(tab => {
   });
 });
 
+
+
 if (window.innerWidth < 768) {
-  document.querySelectorAll('.role').forEach(el => {
-    if (!el.previousElementSibling || el.previousElementSibling.tagName !== 'BR') {
-      el.insertAdjacentHTML('beforebegin', '<br>');
-    }
-  });
+  document.querySelector('.github-icon-pc')?.remove();
 }
-
-// SHOW SKILLS ON REFRESH - safe
-document.querySelector('.section-skills')?.classList.add('show');
-
-if (window.innerWidth < 768) document.querySelector('.github-icon-pc')?.remove();

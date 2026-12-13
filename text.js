@@ -1,5 +1,3 @@
-
-
 const TEXT = {
   settings: {
     font: "'Mulish', sans-serif",
@@ -35,7 +33,7 @@ const TEXT = {
     visible: true,
     name: "John Lawrence Missal",
     bio: "DevOps & Cloud — AWS, Docker, Kubernetes, CI/CD, Prometheus & Grafana. I build APIs and deploy them end-to-end.",
-    githubBtn: "GitHub Profile",
+    githubBtn: "【entity-GitHub¦canonical_name=GitHub】 Profile",
     resumeBtn: "Resume",
     githubLink: "https://github.com/jlm-world",
     resumeLink: "./meow/jlmresume.pdf"
@@ -65,10 +63,15 @@ const TEXT = {
       visible: true,
       columns: 8,
       items: [
+
+
+
+
+
         {
           emoji: "📊",
           title: "Kubernetes & Monitoring",
-          role: "— Orchestration & Observability",
+          role: " Observability",
           date: "Kubernetes • Minikube • Docker • Prometheus • Grafana • Node Exporter • cAdvisor • Nginx Exporter",
           details: [
             "Ran containerized apps on Kubernetes: Minikube using deployments and services.",
@@ -78,9 +81,9 @@ const TEXT = {
           ]
         },
         {
-          emoji: "⚙️",
+          emoji: "⚙",
           title: "CI/CD Pipeline",
-          role: "— Automation & Deployment",
+          role: " Automation & Deployment",
           date: "GitHub Actions • Docker • Docker Hub • CI/CD • Git",
           details: [
             "Built a basic CI/CD pipeline with GitHub Actions to handle build, test, and deploy steps automatically on every push.",
@@ -91,7 +94,7 @@ const TEXT = {
         {
           emoji: "🐍",
           title: "Inventory API",
-          role: "— Backend & Containerization",
+          role: " Backend & Containerization",
           date: "Flask • Python • PostgreSQL • REST APIs • Pytest • CRUD • Docker • Docker Compose",
           details: [
             "Built an inventory API with Flask and PostgreSQL for complete CRUD operations: add, get, update, and delete.",
@@ -99,17 +102,30 @@ const TEXT = {
             "Used Docker and Docker Compose to run the project consistently on any machine without setup problems."
           ]
         },
+
         {
-          emoji: "☁️",
+          emoji: "☁",
           title: "SysAdmin Box",
-          role: "— AWS & Linux Administration",
+          role: "AWS & Linux Administration",
           date: "AWS • EC2 • Amazon Linux • Nginx • Cron • Systemd • S3 • Security Groups • SSH • UFW • IAM",
           details: [
             "Set up a Linux server on AWS EC2 running Amazon Linux 2023 with Nginx for hosting.",
             "Used Cron and Systemd for nightly log cleanup and automatic S3 backups, so the server stayed clean and data stayed safe.",
             "Followed basic security practices with Security Groups, SSH key based access, UFW, and IAM to keep the server protected."
           ]
-        }
+        },
+
+        {
+  emoji: "🌐",
+  title: "JLM Portfolio",
+  role: "— Portfolio Site & Control Panel",
+  date: "HTML • CSS • JavaScript • GitHub Pages • is-a.dev",
+  details: [
+    "Minimal and clean  portfolio site with control-panel system: edit TEXT in text.js to change content, no rebuild needed.",
+    "Rendering engine in script.js reads TEXT and paints hero, skills, projects, and contact sections.",
+    "Added page system for projects, 4 per page on PC, all on phone, with role links to each project's README."
+  ]
+}
       ]
     },
     {
@@ -131,11 +147,8 @@ const TEXT = {
         { icon: "https://cdn.simpleicons.org/gmail/ffffff", text: "email me", link: "mailto:johnlawrencemissal@gmail.com" },
         { icon: "https://cdn.simpleicons.org/whatsapp/ffffff", text: "text me", link: "https://wa.me/917542066419" },
         { icon: "https://cdn.simpleicons.org/instagram/ffffff", text: "instagram", link: "https://www.instagram.com/john.lawrence.missal/" },
-        { icon: "https://cdn.simpleicons.org/blogger/ffffff", text: "my blogs", link: "https://jlm.mataroa.blog/" },
-      ],
-      connectText: "Let's Connect ! 🥰",
-
+        { icon: "https://cdn.simpleicons.org/blogger/ffffff", text: "my blogs", link: "https://jlm.mataroa.blog/" }
+      ]
     }
   ]
 };
-
