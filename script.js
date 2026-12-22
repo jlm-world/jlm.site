@@ -139,7 +139,7 @@ window.showProjPage = function (page) {
     return;
   }
   // PC: 4 per page
-  const perPage = 4;
+  const perPage = 2;
   const totalPages = Math.ceil(items.length / perPage);
   window.projPage = Math.max(1, Math.min(page, totalPages));
   items.forEach((item, i) => {
