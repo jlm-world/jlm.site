@@ -27,7 +27,7 @@ body {
 }
 
 .card {
-  background: #0f0f0f;
+  background: #171717;
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 16px;
   padding: 28px;
@@ -454,3 +454,43 @@ h1 {
 .item:has(.details.open) .date {
   display: block !important;
 }
+
+@media (min-width: 768px) {
+  *:has(> .proj-pager) {
+    position: relative !important;
+    min-height: 510px !important;
+    padding-bottom: 0px !important;
+    box-sizing: border-box !important;
+  }
+  .proj-pager {
+    position: absolute !important;
+    bottom: 20px !important;
+    left: 0 !important;
+    right: 0 !important;
+    justify-content: center !important;
+    margin: 0 !important;
+  }
+}
+
+@media (max-width: 767px) {
+  div:has(> .skill-col) {
+    column-count: 2 !important;
+    column-gap: 16px !important;
+  }
+  .skill-col {
+    display: contents !important;
+  }
+  .skill-block {
+    break-inside: avoid !important;
+    display: inline-block !important;
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 767px) {
+  body {
+    zoom: 109% !important;
+  }
+}
+
+

@@ -116,16 +116,16 @@ const TEXT = {
         },
 
         {
-  emoji: "🌐",
-  title: "JLM Portfolio",
-  role: "— Portfolio Site & Control Panel",
-  date: "HTML • CSS • JavaScript • GitHub Pages • is-a.dev",
-  details: [
-    "Minimal and clean  portfolio site with control-panel system: edit TEXT in text.js to change content, no rebuild needed.",
-    "Rendering engine in script.js reads TEXT and paints hero, skills, projects, and contact sections.",
-    "Added page system for projects, 4 per page on PC, all on phone, with role links to each project's README."
-  ]
-}
+          emoji: "🌐",
+          title: "JLM Portfolio",
+          role: "— Portfolio Site & Control Panel",
+          date: "HTML • CSS • JavaScript • GitHub Pages • is-a.dev",
+          details: [
+            "Minimal and clean  portfolio site with control-panel system: edit TEXT in text.js to change content, no rebuild needed.",
+            "Rendering engine in script.js reads TEXT and paints hero, skills, projects, and contact sections.",
+            "Added page system for projects, 4 per page on PC, all on phone, with role links to each project's README."
+          ]
+        }
       ]
     },
     {
