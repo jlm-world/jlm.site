@@ -32,8 +32,8 @@ const TEXT = {
   hero: {
     visible: true,
     name: "John Lawrence Missal",
-    bio: "DevOps & Cloud — AWS, Docker, Kubernetes, CI/CD, Prometheus & Grafana. I build APIs and deploy them end-to-end.",
-    githubBtn: "【entity-GitHub¦canonical_name=GitHub】 Profile",
+    bio: "DevOps & Cloud — Built 4 hands-on projects covering AWS Linux servers, Dockerized APIs, CI/CD automation, and Kubernetes monitoring with Prometheus & Grafana.",
+    githubBtn: `<img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" alt="" style="width:28px;height:28px;object-fit:contain;display:block;flex:none">`,
     resumeBtn: "Resume",
     githubLink: "https://github.com/jlm-world",
     resumeLink: "./meow/jlmresume.pdf"
@@ -58,7 +58,7 @@ const TEXT = {
     },
     {
       id: "experience",
-      title: "Projects",
+      title: "Projects | 5",
       type: "items",
       visible: true,
       columns: 8,
@@ -118,7 +118,7 @@ const TEXT = {
         {
           emoji: "🌐",
           title: "JLM Portfolio",
-          role: "— Portfolio Site & Control Panel",
+          role: "Portfolio Site & Control Panel",
           date: "HTML • CSS • JavaScript • GitHub Pages • is-a.dev",
           details: [
             "Minimal and clean  portfolio site with control-panel system: edit TEXT in text.js to change content, no rebuild needed.",
@@ -142,13 +142,18 @@ const TEXT = {
       type: "socials",
       visible: true,
       columns: 2,
-      socials: [
-        { icon: "https://img.icons8.com/ios-filled/50/ffffff/linkedin.png", text: "linkedin", link: "https://www.linkedin.com/in/johnlawrencemissal/" },
-        { icon: "https://cdn.simpleicons.org/gmail/ffffff", text: "email me", link: "mailto:johnlawrencemissal@gmail.com" },
-        { icon: "https://cdn.simpleicons.org/whatsapp/ffffff", text: "text me", link: "https://wa.me/917542066419" },
-        { icon: "https://cdn.simpleicons.org/instagram/ffffff", text: "instagram", link: "https://www.instagram.com/john.lawrence.missal/" },
-        { icon: "https://cdn.simpleicons.org/blogger/ffffff", text: "my blogs", link: "https://jlm.mataroa.blog/" }
-      ]
+      socials:
+
+        [
+          { icon: "https://commons.wikimedia.org/wiki/Special:FilePath/LinkedIn%20icon.svg", text: "linkedin", link: "https://www.linkedin.com/in/johnlawrencemissal/" },
+          { icon: "https://commons.wikimedia.org/wiki/Special:FilePath/Gmail%20icon%20(2020).svg", text: "email me", link: "mailto:johnlawrencemissal@gmail.com" },
+          { icon: "https://commons.wikimedia.org/wiki/Special:FilePath/WhatsApp.svg", text: "text me", link: "https://wa.me/917542066419" },
+          { icon: "https://commons.wikimedia.org/wiki/Special:FilePath/Instagram%20logo%202022.svg", text: "instagram", link: "https://www.instagram.com/john.lawrence.missal/" },
+          { icon: "https://commons.wikimedia.org/wiki/Special:FilePath/Blogger.svg", text: "my blogs", link: "https://jlm.mataroa.blog/" } , 
+
+         { icon: "https://cdn.simpleicons.org/discord/5865F2", text: "discord", link: "https://discord.com/users/604316244455456791" }
+        ]
+
     }
   ]
 };
