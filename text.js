@@ -1,6 +1,6 @@
 const TEXT = {
   settings: {
-    font: "'Mulish', sans-serif",
+    font: "'Muli', sans-serif",
     background: "#000",
     textColor: "#e4e4e7",
     mutedColor: "#a1a1aa",
@@ -141,7 +141,7 @@ const TEXT = {
       title: "Let's Connect! 🥰",
       type: "socials",
       visible: true,
-      columns: 2,
+      columns: 8,
       socials:
 
         [
