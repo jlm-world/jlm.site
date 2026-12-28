@@ -3,7 +3,7 @@
 body{background:radial-gradient(1000px 500px at 50% -10%,#1c1c1e,#000 55%);color:#f4f4f5;padding:18px;zoom:92%}
 .wrap{max-width:1250px;margin:auto;display:flex!important;flex-direction:column!important;gap:16px}
 .sections-box{display:contents}
-.card{background:linear-gradient(#000000,#1f0e0e);border:px solid  ;border-radius:30px;padding:32px;box-shadow:0 90px 50px rgba(0,0,0,.45);transition:.25s}
+.card{background:linear-gradient(#000000,#0e0606);border:px solid  ;border-radius:30px;padding:32px;box-shadow:0 90px 50px rgba(0,0,0,.45);transition:.25s}
 .label{font-size:13px;letter-spacing:3.5px;text-transform:uppercase;color:#8e8e93;border-bottom:1px solid rgba(255,255,255,.07);padding-bottom:14px;margin-bottom:18px}
 h1{font-size:28px;line-height:1.15}
 .sub,.details,.welcome,.section-text{color:#a1a1aa;font-weight:600;line-height:1.7}
