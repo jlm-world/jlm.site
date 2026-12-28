@@ -57,7 +57,7 @@ h1{font-size:28px;line-height:1.15}
 @media(min-width:768px){
 .card{padding:36px}h1{font-size:38px}.sub{font-size:17px}
 .section-experience .section-content{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.section-experience .details{display:block;font-size:16px}
+.section-experience .details{display:block;font-size:15px}
 .section-experience .arrow{transform:rotate(90deg)}
 .section-experience .item .date{display:block;font-size:13px}
 .section-experience .title{font-size:19px;line-height:1.4}
