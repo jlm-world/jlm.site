@@ -134,7 +134,7 @@ function renderPortfolio() {
 // Projects pager: PC 2 per page, phone all
 window.projPage = 1;
 window.showProjPage = function(page = 1) {
-  const section = document.querySelector('.section-experience, .section-projects');
+  const section = document.querySelector('.section-proj, .section-proj');
   if (!section) return;
   const items = [...section.querySelectorAll('.item')];
   if (!items.length) return;
@@ -190,3 +190,5 @@ if (document.readyState === 'loading')
   document.addEventListener('DOMContentLoaded', initPortfolio);
 else
   initPortfolio();
+
+

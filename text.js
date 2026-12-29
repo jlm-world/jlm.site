@@ -57,7 +57,7 @@ const TEXT = {
       ]
     },
     {
-      id: "experience",
+      id: "proj",
       title: "Projects | 5",
       type: "items",
       visible: true,
@@ -128,8 +128,18 @@ const TEXT = {
         }
       ]
     },
+
+     {
+      id: "edu",
+      title: "Education",
+      type: "items",
+      visible: false,
+      columns: 12,
+      items: []
+    },
+
     {
-      id: "projects",
+      id: "exp",
       title: "Experience",
       type: "items",
       visible: false,
@@ -157,3 +167,4 @@ const TEXT = {
     }
   ]
 };
+
