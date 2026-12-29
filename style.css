@@ -39,15 +39,13 @@ h1{font-size:28px;line-height:1.15}
 .github-icon-phone img{width:20px;height:20px}
 ::-webkit-scrollbar{width:5px}
 ::-webkit-scrollbar-thumb{background:#2c2c2e;border-radius:99px}
-.contact-icon{width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center}
-.contact-icon img{width:22px;height:22px;filter:none}
-.contact-icons{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;align-items:center;margin-top:16px}
-.contact-icon img{width:22px;height:22px}
+.contact-icons{display:flex;flex-wrap:nowrap;justify-content:center;align-items:center;gap:clamp(6px,2vw,12px);width:100%;margin-top:8px}
+.contact-icon{flex:1 1 0;min-width:0;max-width:50px;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center}
+.contact-icon img{width:44%;height:auto;filter:none}
 .connect,.connectText{text-align:center}
 .connect{font-size:18px}
 .connect-gif{width:60px}
 .section-contact{padding:19px 12px!important}
-.section-contact .contact-icons{margin-top:8px}
 .section-contact .connect{margin-bottom:8px}
 .section-experience .role{display:block;width:100%}
 .proj-pager{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:16px;color:#a1a1aa}
