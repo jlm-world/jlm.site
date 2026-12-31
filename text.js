@@ -36,7 +36,7 @@ const TEXT = {
     githubBtn: `<img src="https://github.githubassets.com/assets/GitHub-Mark-ea2971cee799.png" alt="" style="width:28px;height:28px;object-fit:contain;display:block;flex:none">`,
     resumeBtn: "Resume",
     githubLink: "https://github.com/jlm-world",
-    resumeLink: "./meow/jlmresume.pdf"
+    resumeLink: "./mow/jlmresume.pdf"
   },
   sections: [
     {
